@@ -2,10 +2,10 @@
   "name": "vocabulary-telebot",
   "version": "1.0.0",
   "description": "Simple Telegram bot for vocabulary learning",
-  "main": "bot.js",
+  "main": "src/index.js",
   "scripts": {
-    "start": "node bot.js",
-    "dev": "nodemon bot.js"
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
   },
   "keywords": [
     "telegram",
